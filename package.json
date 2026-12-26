@@ -1,0 +1,21 @@
+{
+  "name": "pi-workspace-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A project-local Pi setup with TypeScript extensions, themes, and npm tools",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "setup": "npm ci --prefix .pi/extensions/workflow --omit=dev --ignore-scripts",
+    "start": "pi",
+    "typecheck": "tsc --noEmit",
+    "doctor": "node tools/check-setup.ts",
+    "check": "npm run typecheck && npm run doctor"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}

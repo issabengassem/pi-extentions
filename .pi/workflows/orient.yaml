@@ -1,0 +1,12 @@
+description: "Explain where to find something in this workspace without editing files."
+phases:
+  - id: inspect
+    tools: [read, grep, find, ls]
+    output:
+      type: text
+      description: "A short Markdown answer with paths and next steps."
+    prompt: |
+      Answer this question about the workspace: {{input}}
+      Inspect relevant files using only the available read-only tools.
+      Give a brief answer, name the files the user should open, and distinguish
+      what you verified from what you inferred.

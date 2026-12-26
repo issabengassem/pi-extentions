@@ -1,0 +1,8 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "theme": "hypr-waves",
+  "editorPaddingX": 1,
+  "hideThinkingBlock": true,
+  "defaultThinkingLevel": "medium",
+  "treeFilterMode": "no-tools"
+}

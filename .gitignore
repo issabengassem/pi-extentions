@@ -1,0 +1,19 @@
+# Dependencies and generated files
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+
+# Credentials and personal Pi state
+.env
+.env.*
+!.env.example
+auth.json
+.pi/sessions/
+.pi/memory/
+.pi/snapshots/
